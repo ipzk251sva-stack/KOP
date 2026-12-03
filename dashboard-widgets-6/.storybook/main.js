@@ -1,0 +1,1 @@
+export default { stories: ['../src/ui/**/*.stories.jsx'], framework: '@storybook/react-vite' };
